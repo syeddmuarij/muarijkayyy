@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080912">
+    <title>Until Our Moment</title>
+    <link rel="stylesheet" href="styles.css?v=20260527-2">
+  </head>
+  <body class="waiting-page">
+    <main class="gate" id="memoryGate" aria-live="polite">
+      <canvas class="gate-canvas" id="gateCanvas" aria-hidden="true"></canvas>
+      <div class="flower-rain" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <section class="gate-panel">
+        <p class="kicker">May 27, 2026 - 7:25 PM</p>
+        <h1>Until Our Moment</h1>
+        <p id="gateIntro">One year ago at 7:25 PM, Kaynaaat texted and changed Muarij's life.</p>
+        <div class="gate-countdown" id="gateCountdown" aria-label="Countdown to May 27, 2026 at 7:25 PM">
+          <div><strong id="gateDays">0</strong><span>days</span></div>
+          <div><strong id="gateHours">0</strong><span>hours</span></div>
+          <div><strong id="gateMinutes">0</strong><span>minutes</span></div>
+          <div><strong id="gateSeconds">0</strong><span>seconds</span></div>
+        </div>
+        <p class="gate-complete" id="gateComplete" hidden>Finally, we made it. It is our time.</p>
+        <form id="gateForm" class="gate-form">
+          <label for="gateCode" id="gateQuestion">Name the person who is the most important in Muarij's life</label>
+          <div class="gate-row">
+            <input id="gateCode" name="gateCode" type="text" autocomplete="off" placeholder="Answer">
+            <button type="submit" class="button primary">Unlock</button>
+          </div>
+          <p class="form-note" id="gateMessage">Answer with her name.</p>
+        </form>
+      </section>
+    </main>
+
+    <script src="content.js?v=20260527-2"></script>
+    <script src="wait.js?v=20260527-2"></script>
+  </body>
+</html>

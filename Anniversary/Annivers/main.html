@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#15101f">
+    <title>One Year With You</title>
+    <link rel="stylesheet" href="styles.css?v=20260527-2">
+  </head>
+  <body class="main-page">
+    <header class="site-header" id="siteHeader">
+      <a class="brand" href="#home" aria-label="Go to opening">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span id="brandText">For Kaynaaat</span>
+      </a>
+      <nav class="top-nav" aria-label="Anniversary sections">
+        <a href="#universe">Her</a>
+        <a href="#story">Story</a>
+        <a href="#distance">Distance</a>
+        <a href="#reasons">Reasons</a>
+        <a href="#letter">Letter</a>
+        <a href="#forever">Forever</a>
+      </nav>
+      <button class="icon-button" id="musicToggle" type="button" aria-label="Play soft music" title="Play soft music">
+        <span class="music-icon" aria-hidden="true"></span>
+      </button>
+    </header>
+
+    <main id="mainContent">
+      <section class="hero section-dark" id="home">
+        <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+        <div class="hero-inner">
+          <p class="kicker" id="heroKicker">May 27, 2025</p>
+          <h1 id="heroTitle">One Year With You</h1>
+          <p class="hero-copy" id="heroCopy">
+            One year ago, on May 27, 2025, you came into my life.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#story">Begin our story</a>
+            <button class="button secondary" type="button" id="surpriseButton">A small surprise</button>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#countdown" aria-label="Scroll to countdown">
+          <span></span>
+        </a>
+      </section>
+
+      <section class="countdown-band" id="countdown">
+        <div class="content-wrap countdown-grid">
+          <div>
+            <p class="kicker">Our first anniversary lite? haha </p>
+            <h2 id="countdownTitle">Counting every heartbeat to May 27, 2026 at 7:25 PM</h2>
+            <p id="countdownMessage">
+              Every day since May 27, 2025 at 7:25 PM has carried a piece of you MY LOVE.
+            </p>
+          </div>
+          <div class="countdown-moment">
+            <div class="time-grid" id="countdownGrid" aria-label="Countdown to anniversary">
+              <div class="time-tile">
+                <strong id="daysLeft">0</strong>
+                <span>days</span>
+              </div>
+              <div class="time-tile">
+                <strong id="hoursLeft">0</strong>
+                <span>hours</span>
+              </div>
+              <div class="time-tile">
+                <strong id="minutesLeft">0</strong>
+                <span>minutes</span>
+              </div>
+              <div class="time-tile">
+                <strong id="secondsLeft">0</strong>
+                <span>seconds</span>
+              </div>
+            </div>
+            <div class="countdown-finale" id="countdownFinale" hidden>
+              <strong>&#127881; Finally, we made it &#10084;</strong>
+              <span>Zero days, zero hours, zero minutes, zero seconds - and one full year of us.</span>
+            </div>
+            <div class="countdown-celebration" id="countdownCelebration" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div class="content-wrap stats-row" id="statsRow"></div>
+      </section>
+
+      <section class="section-light universe-section" id="universe">
+        <div class="content-wrap split-heading">
+          <div>
+            <p class="kicker">The little universe of Kaynaaat</p>
+            <h2>Everything That Feels Like Her</h2>
+          </div>
+          <p>
+            Bollywood girl, sensitive heart, pure soul, nature lover and VERY IMPPPP: MEEEEEEEEEE, ooo she loves me (blessed me).
+          </p>
+        </div>
+        <div class="content-wrap universe-grid" id="universeGrid"></div>
+      </section>
+
+      <section class="section-light" id="story">
+        <div class="content-wrap section-heading">
+          <p class="kicker">Chapter by chapter</p>
+          <h2>Our Story</h2>
+          <p>
+            A place for the first hello, the latest goodbye, the soft feelings, and the moment love became impossible to hide.
+          </p>
+        </div>
+        <div class="timeline content-wrap" id="timeline"></div>
+      </section>
+
+      <section class="section-warm" id="feelings">
+        <div class="content-wrap split-heading">
+          <div>
+            <p class="kicker">What changed inside us</p>
+            <h2>When We Started Feeling It</h2>
+          </div>
+          <p>
+            Some feelings arrive quietly. Some become the loudest truth in the room.
+          </p>
+        </div>
+        <div class="content-wrap feelings-grid" id="feelingsGrid"></div>
+      </section>
+
+      <section class="distance section-dark" id="distance">
+        <div class="content-wrap distance-layout">
+          <div>
+            <p class="kicker">Different places, same sky</p>
+            <h2 id="distanceTitle">Saudi Arabia may hold you for now, but my heart knows the way.</h2>
+            <p id="distanceCopy">
+              I am proud of you for working so far away. I know it is not easy, but I hope this reminds you that you are loved through every busy shift and every tired evening.
+            </p>
+            <div class="clock-row">
+              <div class="clock-tile">
+                <span>Pakistan time</span>
+                <strong id="localClock">--:--</strong>
+              </div>
+              <div class="clock-tile">
+                <span>Saudi Arabia time</span>
+                <strong id="riyadhClock">--:--</strong>
+              </div>
+            </div>
+          </div>
+          <div class="map-panel">
+            <canvas id="distanceCanvas" width="640" height="430" aria-label="A line connecting two distant hearts"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-light" id="hard-times">
+        <div class="content-wrap split-heading">
+          <div>
+            <p class="kicker">The days that tested us</p>
+            <h2>Hard Times We Faced</h2>
+          </div>
+          <p>
+            The beautiful parts matter. So do the days when love had to be patient, brave, and gentle.
+          </p>
+        </div>
+        <div class="content-wrap hard-grid" id="hardTimesGrid"></div>
+      </section>
+
+      <section class="section-rich" id="reasons">
+        <div class="content-wrap reasons-layout">
+          <div>
+            <p class="kicker">365 little truths</p>
+            <h2>Reasons I Love You</h2>
+            <p>
+              One for every day since you came into my life. Open any heart, or let fate choose one.
+            </p>
+            <div class="reason-controls">
+              <button class="button primary" type="button" id="randomReason">Choose for her</button>
+              <button class="button ghost" type="button" id="showAllReasons">Show all</button>
+            </div>
+          </div>
+          <div class="reason-spotlight" id="reasonSpotlight">
+            <span>Reason 001</span>
+            <p>You made my life feel warmer from the moment you entered it.</p>
+          </div>
+        </div>
+        <div class="content-wrap heart-grid" id="heartGrid" aria-label="365 love reasons"></div>
+      </section>
+
+      <section class="section-warm insecurity-section" id="insecure">
+        <div class="content-wrap insecurity-layout">
+          <div>
+            <p class="kicker">For the mirror days</p>
+            <h2 id="insecurityTitle">Open Whenever You Feel Insecure About Yourself</h2>
+          </div>
+          <article class="insecurity-note" id="insecurityNote"></article>
+        </div>
+      </section>
+
+      <section class="section-warm letter-section" id="letter">
+        <div class="content-wrap letter-layout">
+          <div>
+            <p class="kicker">For your eyes</p>
+            <h2>A Letter From Me</h2>
+            <p>
+              This is where the site becomes a handwritten feeling. Click the envelope whenever your heart is ready.
+            </p>
+          </div>
+          <button class="envelope" id="letterEnvelope" type="button" aria-expanded="false">
+            <span class="envelope-flap"></span>
+            <span class="envelope-paper">
+              <span>Open my heart</span>
+            </span>
+          </button>
+        </div>
+        <article class="content-wrap love-letter" id="loveLetter" hidden></article>
+      </section>
+
+      <section class="section-light" id="open-when">
+        <div class="content-wrap section-heading">
+          <p class="kicker">For the days I cannot hold your hand</p>
+          <h2>Open When</h2>
+        </div>
+        <div class="content-wrap open-grid" id="openWhenGrid"></div>
+      </section>
+
+      <section class="section-dark gallery-section" id="gallery">
+        <div class="content-wrap split-heading">
+          <div>
+            <p class="kicker">Proof that love happened here</p>
+            <h2>Memory Gallery</h2>
+          </div>
+          <p>
+            Photos, screenshots, voice-call memories, places, gifts, and small moments that still live in the heart.
+          </p>
+        </div>
+        <div class="content-wrap gallery-grid" id="galleryGrid"></div>
+      </section>
+
+      <section class="section-warm" id="promises">
+        <div class="content-wrap promise-layout">
+          <div>
+            <p class="kicker">A jar full of tomorrows</p>
+            <h2>Promise Jar</h2>
+            <p>
+              Pull one promise whenever you need to remember the future I am trying to build with you.
+            </p>
+            <button class="button primary" type="button" id="promiseButton">Pull a promise</button>
+          </div>
+          <div class="promise-card" id="promiseCard">
+            <span>Promise</span>
+            <p>I promise to keep choosing you, especially on the days distance feels heavy.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-light" id="future">
+        <div class="content-wrap split-heading">
+          <div>
+            <p class="kicker">The life waiting for us</p>
+            <h2>Future Us</h2>
+          </div>
+          <p>
+            Not only memories. A place for the dreams we are still walking toward.
+          </p>
+        </div>
+        <div class="content-wrap future-grid" id="futureGrid"></div>
+      </section>
+
+      <section class="section-rich reply-section" id="reply">
+        <div class="content-wrap reply-layout">
+          <div>
+            <p class="kicker">A secret corner for her</p>
+            <h2>Leave a Little Reply</h2>
+            <p>
+              Whatever she writes here is saved only inside this browser on this device. It is not sent to Muarij unless she chooses to prepare an email.
+            </p>
+          </div>
+          <form class="reply-form" id="replyForm">
+            <label for="replyText">Your heart, in your words</label>
+            <textarea id="replyText" rows="5" placeholder="Write anything you want him to read one day..."></textarea>
+            <div class="reply-actions">
+              <button class="button secondary" type="submit">Save this feeling</button>
+              <button class="button secondary" type="button" id="replyEmail">Prepare email</button>
+            </div>
+            <p class="form-note" id="replyStatus"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="finale section-dark" id="forever">
+        <canvas class="finale-canvas" id="finaleCanvas" aria-hidden="true"></canvas>
+        <div class="content-wrap finale-content">
+          <p class="kicker">Happy 1 year, my love</p>
+          <h2 id="finaleTitle">This is only our first chapter.</h2>
+          <p id="finaleCopy">
+            May 27 will always be the date my world learned your name.
+          </p>
+          <div class="finale-actions">
+            <button class="button primary" type="button" id="loveBurst">I love you</button>
+            <button class="button secondary" type="button" id="printPage">Keep a copy</button>
+          </div>
+        </div>
+      </section>
+      <footer class="site-footer">
+        <div class="content-wrap">
+          <p>Made with love &#10084; by Muarij for his Kaynaaat. This little world belongs only to her; every right, every smile, and all royal royalties go to the Supreme Leader of his heart.</p>
+        </div>
+      </footer>
+    </main>
+
+    <div class="modal" id="messageModal" hidden>
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" type="button" id="modalClose" aria-label="Close message">x</button>
+        <p class="kicker" id="modalKicker">For you</p>
+        <h2 id="modalTitle">A message</h2>
+        <p id="modalBody"></p>
+      </div>
+    </div>
+
+    <div class="reason-popup" id="reasonModal" hidden>
+      <div class="reason-popup-panel" role="dialog" aria-modal="true" aria-labelledby="reasonModalTitle">
+        <button class="modal-close reason-popup-close" type="button" id="reasonModalClose" aria-label="Close reason">x</button>
+        <span class="reason-popup-heart" aria-hidden="true"></span>
+        <p class="kicker">365 reasons why I love you</p>
+        <h2 id="reasonModalTitle">Reason 001</h2>
+        <p id="reasonModalBody"></p>
+      </div>
+    </div>
+
+    <script src="content.js?v=20260527-2"></script>
+    <script src="script.js?v=20260527-2"></script>
+  </body>
+</html>
